@@ -14,7 +14,8 @@ const MAX_CHARS = 200;
 // The song, the lyric, and the pothole that got the replay.
 const LINE =
   "The National's 'Slow Show' — the last-verse line 'I dreamed about you for 29 years', " +
-  'looped on the last bus home through one November, replayed at the same pothole every night.';
+  'looped in headphones on the last bus home through one November, replayed at the same pothole ' +
+  'every night.';
 
 function buildLine(): string {
   const line = LINE.replace(/\s+/g, ' ').trim();

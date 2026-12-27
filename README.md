@@ -15,7 +15,7 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 `main.ts` writes `/output/entry.txt` (or `out/entry.txt` when `MAKEFUN_OUTPUT_DIR` is set) with the
-single 176-character line and exits 0. Node 22 standard library only, nothing from the network.
+single 190-character line and exits 0. Node 22 standard library only, nothing from the network.
 
 ---
 
